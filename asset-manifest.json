@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/moviefonderinfo/static/css/main.555d1774.css",
+    "main.js": "/moviefonderinfo/static/js/main.6a3ba487.js",
+    "static/js/453.411a75b5.chunk.js": "/moviefonderinfo/static/js/453.411a75b5.chunk.js",
+    "index.html": "/moviefonderinfo/index.html",
+    "main.555d1774.css.map": "/moviefonderinfo/static/css/main.555d1774.css.map",
+    "main.6a3ba487.js.map": "/moviefonderinfo/static/js/main.6a3ba487.js.map",
+    "453.411a75b5.chunk.js.map": "/moviefonderinfo/static/js/453.411a75b5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.555d1774.css",
+    "static/js/main.6a3ba487.js"
+  ]
+}

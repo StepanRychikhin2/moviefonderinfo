@@ -1,0 +1,15 @@
+.app-shell {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, rgba(255, 77, 190, 0.18), transparent 35%),
+    linear-gradient(135deg, #2b1055 0%, #5a189a 45%, #ff4ecd 100%);
+  color: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input {
+  font: inherit;
+}

@@ -1,0 +1,12 @@
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.empty-state {
+  padding: 3rem 0;
+  text-align: center;
+  color: #d6c8ff;
+  font-size: 1rem;
+}
